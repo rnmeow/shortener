@@ -12,8 +12,8 @@ importers:
         specifier: ^4.11.7
         version: 4.11.9
       nanoid:
-        specifier: ^5.1.6
-        version: 5.1.6
+        specifier: ^5.1.7
+        version: 5.1.7
     devDependencies:
       '@cloudflare/workers-types':
         specifier: ^4.20260210.0
@@ -442,8 +442,8 @@ packages:
     engines: {node: '>=18.0.0'}
     hasBin: true
 
-  nanoid@5.1.6:
-    resolution: {integrity: sha512-c7+7RQ+dMB5dPwwCp4ee1/iV/q2P6aK1mTZcfr1BTuVlyW9hJYiMPybJCcnBlQtuSmTIWNeazm/zqNoZSSElBg==}
+  nanoid@5.1.7:
+    resolution: {integrity: sha512-ua3NDgISf6jdwezAheMOk4mbE1LXjm1DfMUDMuJf4AqxLFK3ccGpgWizwa5YV7Yz9EpXwEaWoRXSb/BnV0t5dQ==}
     engines: {node: ^18 || >=20}
     hasBin: true
 
@@ -830,7 +830,7 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  nanoid@5.1.6: {}
+  nanoid@5.1.7: {}
 
   path-to-regexp@6.3.0: {}
 
