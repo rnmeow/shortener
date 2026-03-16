@@ -24,6 +24,6 @@
   },
   "dependencies": {
     "hono": "^4.11.7",
-    "nanoid": "^5.1.6"
+    "nanoid": "^5.1.7"
   }
 }
