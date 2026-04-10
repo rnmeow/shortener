@@ -19,7 +19,7 @@
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^4.20260210.0",
-    "prettier": "^3.8.1",
+    "prettier": "^3.8.2",
     "wrangler": "^4.54.0"
   },
   "dependencies": {
